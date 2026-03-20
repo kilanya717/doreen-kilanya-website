@@ -3,47 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Campaign Website</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Hon. Doreen Jeruto Rop Kilanya's Campaign</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background-color: #007bff; color: white; padding: 20px; text-align: center; }
+        section { padding: 20px; }
+        footer { background-color: #007bff; color: white; text-align: center; padding: 10px; }
+        .social-links a { color: white; margin: 0 10px; }
+        .responsive { max-width: 100%; height: auto; }
+        @media (max-width: 600px) { 
+            header, footer { text-align: center; }
+        }
+    </style>
 </head>
 <body>
-    <!-- Hero Section -->
-    <header class="hero">
-        <h1>Welcome to the Campaign!</h1>
-        <p>Join us in making a difference!</p>
-        <a href="#" class="cta-button">Get Involved</a>
-    </header>
 
-    <!-- Profile Card -->
-    <section class="profile-card">
-        <img src="profile.jpg" alt="Candidate Profile">
-        <h2>Candidate Name</h2>
-        <p>Brief Bio about the candidate goes here.</p>
-    </section>
+<header>
+    <h1>Hon. Doreen Jeruto Rop Kilanya</h1>
+    <h2>Candidate for [Position]</h2>
+</header>
 
-    <!-- Manifesto Section -->
-    <section class="manifesto">
-        <h2>Our Manifesto</h2>
-        <p>Details about the manifesto and campaign goals.</p>
-    </section>
+<section id="about">
+    <h2>About</h2>
+    <p>Hon. Doreen Jeruto Rop Kilanya is dedicated to serving the community with integrity and compassion. Her vision is to empower and uplift our people.</p>
+</section>
 
-    <!-- Gallery Section -->
-    <section class="gallery">
-        <h2>Gallery</h2>
-        <img src="image1.jpg" alt="Gallery Image 1">
-        <img src="image2.jpg" alt="Gallery Image 2">
-        <img src="image3.jpg" alt="Gallery Image 3">
-    </section>
+<section id="platform">
+    <h2>Platform / Manifesto</h2>
+    <ul>
+        <li>Promoting education and youth empowerment.</li>
+        <li>Improving healthcare facilities.</li>
+        <li>Ensuring job creation and economic growth.</li>
+    </ul>
+</section>
 
-    <!-- Comments Functionality -->
-    <section class="comments">
-        <h2>Leave a Comment</h2>
-        <form>
-            <textarea placeholder="Your comment..."></textarea>
-            <button type="submit">Submit</button>
-        </form>
-    </section>
+<section id="gallery">
+    <h2>Gallery</h2>
+    <img src="image1.jpg" alt="Campaign Event 1" class="responsive">
+    <img src="image2.jpg" alt="Campaign Event 2" class="responsive">
+</section>
 
-    <script src="script.js"></script>
+<section id="contact">
+    <h2>Contact</h2>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br>
+        <input type="submit" value="Submit">
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Hon. Doreen Jeruto Rop Kilanya</p>
+    <div class="social-links">
+        <a href="https://facebook.com/ddk">Facebook</a>
+        <a href="https://twitter.com/ddk">Twitter</a>
+        <a href="https://instagram.com/ddk">Instagram</a>
+    </div>
+</footer>
+
 </body>
 </html>
